@@ -1,0 +1,46 @@
+Class 2: Recursion
+
+Topics Covered:
+- Recursive Functions
+- Base Condition
+- Recursive Calls
+- Recursion Tree
+- Programs:
+  - Factorial
+  - Fibonacci
+  - Sum of N Numbers
+  - GCD
+- Learn:
+  - Recursion vs Iteration
+  - Memory Stack Usage
+
+---
+
+1. Recursive Functions:
+   - Functions that call themselves to solve a problem by breaking it into subproblems.
+
+2. Base Condition:
+   - The condition under which recursion stops (prevents infinite recursion).
+
+3. Recursive Calls:
+   - The function calls itself with a different argument to approach the base condition.
+
+4. Recursion Tree:
+   - A tree diagram showing how recursive calls are made and how the problem is divided.
+
+5. Programs:
+   - Factorial: Calculates n! using recursion.
+   - Fibonacci: Finds nth Fibonacci number using recursion.
+   - Sum of N Numbers: Sums numbers from 1 to n recursively.
+   - GCD: Finds the greatest common divisor using recursion.
+
+6. Recursion vs Iteration:
+   - Recursion uses function calls and stack, while iteration uses loops.
+   - Recursion can be more intuitive for problems that can be divided into similar subproblems.
+
+7. Memory Stack Usage:
+   - Each recursive call uses stack memory. Too many calls can cause stack overflow.
+
+---
+
+This file summarizes the fundamental concepts and programs related to recursion discussed in Day 2.

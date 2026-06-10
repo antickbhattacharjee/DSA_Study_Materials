@@ -1,0 +1,19 @@
+Class 15: Greedy & Dynamic Programming + Revision
+
+Topics:
+- Greedy Algorithms: Activity Selection, Coin Change
+- Dynamic Programming: Fibonacci DP, 0/1 Knapsack (Concept)
+- Final Revision: Searching, Sorting, Linked List, Stack, Queue, Trees, Hashing, Graphs
+
+---
+
+Greedy Algorithms:
+- Activity Selection: Select the maximum number of non-overlapping activities.
+- Coin Change: Find the minimum number of coins for a given amount using available denominations.
+
+Dynamic Programming:
+- Fibonacci DP: Compute Fibonacci numbers efficiently using memoization or tabulation.
+- 0/1 Knapsack (Concept): Given weights and values, maximize value in a knapsack of fixed capacity. Each item can be included or excluded.
+
+Final Revision:
+- Review all major DSA topics: Searching, Sorting, Linked List, Stack, Queue, Trees, Hashing, Graphs.

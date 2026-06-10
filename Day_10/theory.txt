@@ -1,0 +1,26 @@
+Class 10: Expression Evaluation
+
+Topics:
+- Infix Expression
+- Prefix Expression
+- Postfix Expression
+- Programs: Infix to Postfix, Postfix Evaluation
+- Application: Calculator Design
+
+---
+
+Infix Expression:
+Operators are written in-between operands (e.g., A + B).
+
+Prefix Expression:
+Operators are written before operands (e.g., +AB).
+
+Postfix Expression:
+Operators are written after operands (e.g., AB+).
+
+Programs:
+- Infix to Postfix: Convert an infix expression to postfix using a stack.
+- Postfix Evaluation: Evaluate a postfix expression using a stack.
+
+Application:
+- Calculator Design: Expression evaluation is used in calculators to compute results from user input.

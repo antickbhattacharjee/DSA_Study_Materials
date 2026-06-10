@@ -1,0 +1,31 @@
+Class 11: Trees
+
+Topics:
+- Tree Terminologies
+- Binary Tree
+- Binary Search Tree (BST)
+- Operations: Insert, Delete, Search
+- Traversals: Preorder, Inorder, Postorder
+
+---
+
+Tree Terminologies:
+- Node: Basic unit of a tree.
+- Root: Topmost node.
+- Parent, Child, Sibling, Leaf, Internal Node, Level, Height, Depth, Degree, Subtree, etc.
+
+Binary Tree:
+A tree where each node has at most two children (left and right).
+
+Binary Search Tree (BST):
+A binary tree where the left child is less than the parent and the right child is greater.
+
+Operations:
+- Insert: Add a node to the BST.
+- Delete: Remove a node from the BST.
+- Search: Find a node in the BST.
+
+Traversals:
+- Preorder (Root, Left, Right)
+- Inorder (Left, Root, Right)
+- Postorder (Left, Right, Root)

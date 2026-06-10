@@ -1,0 +1,24 @@
+Class 12: Advanced Trees
+
+Topics:
+- AVL Tree (Theory)
+- Heap
+- Heap Sort
+- Learn: Tree Balancing, Priority Queue Concept
+
+---
+
+AVL Tree (Theory):
+An AVL tree is a self-balancing binary search tree where the difference between heights of left and right subtrees cannot be more than one for all nodes.
+
+Heap:
+A heap is a special tree-based data structure that satisfies the heap property. In a max heap, for any given node, the value is greater than or equal to its children. In a min heap, the value is less than or equal to its children.
+
+Heap Sort:
+Heap sort is a comparison-based sorting technique based on the binary heap data structure. It builds a heap and then repeatedly extracts the maximum (or minimum) element to sort the array.
+
+Tree Balancing:
+Tree balancing ensures that the height of the tree remains logarithmic, improving search, insert, and delete operations. AVL trees are an example of balanced trees.
+
+Priority Queue Concept:
+A priority queue is an abstract data type where each element has a priority. Elements are served based on priority, not just insertion order. Heaps are commonly used to implement priority queues.

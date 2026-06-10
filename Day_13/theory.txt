@@ -1,0 +1,28 @@
+Class 13: Hashing
+
+Topics:
+- Hash Function
+- Hash Table
+- Collision
+- Collision Handling
+- Chaining
+- Linear Probing
+- Practical: Dictionary Search System
+
+---
+
+Hash Function:
+A hash function maps keys to positions in a hash table. Good hash functions distribute keys uniformly.
+
+Hash Table:
+A hash table is a data structure that stores key-value pairs for efficient lookup.
+
+Collision:
+A collision occurs when two keys hash to the same index.
+
+Collision Handling:
+- Chaining: Each table index points to a linked list of entries.
+- Linear Probing: On collision, search for the next available slot in a linear sequence.
+
+Practical:
+- Dictionary Search System: Hash tables are used for fast word lookups in dictionaries and search systems.
