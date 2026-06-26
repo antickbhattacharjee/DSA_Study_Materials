@@ -9,7 +9,7 @@ int top = -1;
 void push(int element) {
     if (top == MAX_SIZE - 1) {
         printf("Stack Overflow! Cannot push %d.\n", element);
-        return;
+        return -1;
     }
     stack[++top] = element;
     printf("Pushed %d onto the stack.\n", element);
@@ -31,7 +31,8 @@ void display() {
         return;
     }
     printf("Stack elements (top to bottom):\n");
-    for (int i = top; i >= 0; i--) {
+    int i;
+    for (i = top; i >= 0; i--) {
         printf("%d\n", stack[i]);
     }
 }
